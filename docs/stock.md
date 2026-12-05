@@ -219,6 +219,6 @@
   </div>
   <div style="text-align:center;margin-top:30px;color:#999;font-size:12px;">
     <p style="margin:4px 0;">© 2025 数据观察</p>
-    <p style="margin:4px 0;">更新时间：2026-12-04 23:24:17</p>
+    <p style="margin:4px 0;">更新时间：2026-12-05 16:30:17</p>
   </div>
 </div>
