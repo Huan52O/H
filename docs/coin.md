@@ -13,31 +13,31 @@
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
               <span style="color:#00f7ff; font-size:12px;">最新价</span>
-              <div style="color:#00ff88; font-size:24px; font-weight:700;">$45508.8</div>
+              <div style="color:#00ff88; font-size:24px; font-weight:700;">$44017.6</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">转换价(6.664)</span>
-              <div style="color:#00ff88; font-size:24px; font-weight:700;">￥303270.64</div>
+              <div style="color:#00ff88; font-size:24px; font-weight:700;">￥293333.29</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H量</span>
-              <div style="font-size:18px;">16734.05 BTC</div>
+              <div style="font-size:18px;">12829.52 BTC</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H开盘</span>
-              <div style="font-size:16px;">$46766.5</div>
+              <div style="font-size:16px;">$45358.2</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H最高</span>
-              <div style="font-size:16px;">$46889.2</div>
+              <div style="font-size:16px;">$46184.6</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H最低</span>
-              <div style="font-size:16px;">$43678.3</div>
+              <div style="font-size:16px;">$43400</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">UTC 0时</span>
-              <div style="font-size:16px;">$45738</div>
+              <div style="font-size:16px;">$44306.4</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">UTC 8时</span>
@@ -52,31 +52,31 @@
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
               <span style="color:#ff00d2; font-size:12px;">最新价</span>
-              <div style="color:#ff4dff; font-size:24px; font-weight:700;">$1409.01</div>
+              <div style="color:#ff4dff; font-size:24px; font-weight:700;">$1376.67</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">转换价(6.664)</span>
-              <div style="color:#ff4dff; font-size:24px; font-weight:700;">￥9389.64</div>
+              <div style="color:#ff4dff; font-size:24px; font-weight:700;">￥9174.13</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H量</span>
-              <div style="font-size:18px;">162753.10 ETH</div>
+              <div style="font-size:18px;">111627.63 ETH</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H开盘</span>
-              <div style="font-size:16px;">$1446.77</div>
+              <div style="font-size:16px;">$1386.26</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H最高</span>
-              <div style="font-size:16px;">$1450.12</div>
+              <div style="font-size:16px;">$1423</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H最低</span>
-              <div style="font-size:16px;">$1351.37</div>
+              <div style="font-size:16px;">$1352</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">UTC 0时</span>
-              <div style="font-size:16px;">$1384.66</div>
+              <div style="font-size:16px;">$1381.16</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">UTC 8时</span>
@@ -87,7 +87,7 @@
   </div>
   <div style="padding:20px; background:#000716; border-top:2px solid #00f7ff33; text-align:center;">
     <p style="margin:0; color:#fffc00; font-size:14px; line-height:1.6;">
-        ⚡ 数据更新：2026-12-16 03:51:15<br>
+        ⚡ 数据更新：2026-12-16 19:56:05<br>
         © 2025 CryptoVision · 实时行情追踪
     </p>
   </div>
