@@ -13,19 +13,19 @@
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
               <span style="color:#00f7ff; font-size:12px;">最新价</span>
-              <div style="color:#00ff88; font-size:24px; font-weight:700;">$47220</div>
+              <div style="color:#00ff88; font-size:24px; font-weight:700;">$46336.2</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">转换价(6.684)</span>
-              <div style="color:#00ff88; font-size:24px; font-weight:700;">￥315618.48</div>
+              <div style="color:#00ff88; font-size:24px; font-weight:700;">￥309711.16</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H量</span>
-              <div style="font-size:18px;">11485.41 BTC</div>
+              <div style="font-size:18px;">5912.11 BTC</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H开盘</span>
-              <div style="font-size:16px;">$44500.7</div>
+              <div style="font-size:16px;">$46989.2</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H最高</span>
@@ -33,15 +33,15 @@
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">24H最低</span>
-              <div style="font-size:16px;">$43826.1</div>
+              <div style="font-size:16px;">$46140</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">UTC 0时</span>
-              <div style="font-size:16px;">$45740.8</div>
+              <div style="font-size:16px;">$47075.2</div>
           </div>
           <div>
               <span style="color:#00f7ff; font-size:12px;">UTC 8时</span>
-              <div style="font-size:16px;">$45371.5</div>
+              <div style="font-size:16px;">$47246.2</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
@@ -52,19 +52,19 @@
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
               <span style="color:#ff00d2; font-size:12px;">最新价</span>
-              <div style="color:#ff4dff; font-size:24px; font-weight:700;">$1563.03</div>
+              <div style="color:#ff4dff; font-size:24px; font-weight:700;">$1541.51</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">转换价(6.684)</span>
-              <div style="color:#ff4dff; font-size:24px; font-weight:700;">￥10447.29</div>
+              <div style="color:#ff4dff; font-size:24px; font-weight:700;">￥10303.45</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H量</span>
-              <div style="font-size:18px;">207006.94 ETH</div>
+              <div style="font-size:18px;">118005.75 ETH</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H开盘</span>
-              <div style="font-size:16px;">$1438.02</div>
+              <div style="font-size:16px;">$1559.76</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H最高</span>
@@ -72,22 +72,22 @@
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">24H最低</span>
-              <div style="font-size:16px;">$1419.39</div>
+              <div style="font-size:16px;">$1531.12</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">UTC 0时</span>
-              <div style="font-size:16px;">$1515.83</div>
+              <div style="font-size:16px;">$1564.23</div>
           </div>
           <div>
               <span style="color:#ff00d2; font-size:12px;">UTC 8时</span>
-              <div style="font-size:16px;">$1497.06</div>
+              <div style="font-size:16px;">$1563.41</div>
           </div>
       </div>
     </div>      
   </div>
   <div style="padding:20px; background:#000716; border-top:2px solid #00f7ff33; text-align:center;">
     <p style="margin:0; color:#fffc00; font-size:14px; line-height:1.6;">
-        ⚡ 数据更新：2026-12-19 20:47:12<br>
+        ⚡ 数据更新：2026-12-20 13:40:08<br>
         © 2025 CryptoVision · 实时行情追踪
     </p>
   </div>
