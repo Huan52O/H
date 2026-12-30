@@ -14,73 +14,16 @@
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#821172; font-size:16px; font-weight:600;">零售价</span>
-              <div style="color:#DE3751; font-size:22px; font-weight:700;">1095元/克</div>
+              <span style="color:#3B9443; font-size:16px; font-weight:600;">零售价</span>
+              <div style="color:#713E71; font-size:22px; font-weight:700;">1071元/克</div>
           </div>
           <div>
-              <span style="color:#821172; font-size:16px; font-weight:600;">换购价</span>
-              <div style="color:#DE3751; font-size:22px; font-weight:700;">750元/克</div>
+              <span style="color:#3B9443; font-size:16px; font-weight:600;">换购价</span>
+              <div style="color:#713E71; font-size:22px; font-weight:700;">739元/克</div>
           </div>
           <div>
-              <span style="color:#821172; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:02:47</div>
-          </div>
-      </div>
-    </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
-      <div style="display:flex; align-items:center; margin-bottom:10px; border-bottom:1px solid #00f7ff33; padding-bottom:8px;">
-        <img src="https://cache.ip138.com/gold/image/public/company/tiny/lukfook.png" style="width:32px; height:32px; margin-right:12px;">
-        <span style="font-size:18px; font-weight:700;">六福珠宝</span>
-      </div>
-      <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
-          <div>
-              <span style="color:#6CB762; font-size:16px; font-weight:600;">零售价</span>
-              <div style="color:#DE202B; font-size:22px; font-weight:700;">1093元/克</div>
-          </div>
-          <div>
-              <span style="color:#6CB762; font-size:16px; font-weight:600;">换购价</span>
-              <div style="color:#DE202B; font-size:22px; font-weight:700;">925元/克</div>
-          </div>
-          <div>
-              <span style="color:#6CB762; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:02:47</div>
-          </div>
-      </div>
-    </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
-      <div style="display:flex; align-items:center; margin-bottom:10px; border-bottom:1px solid #00f7ff33; padding-bottom:8px;">
-        <img src="https://cache.ip138.com/gold/image/public/company/tiny/bjcaibai.png" style="width:32px; height:32px; margin-right:12px;">
-        <span style="font-size:18px; font-weight:700;">菜百首饰</span>
-      </div>
-      <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
-          <div>
-              <span style="color:#49E820; font-size:16px; font-weight:600;">零售价</span>
-              <div style="color:#0C7B62; font-size:22px; font-weight:700;">1090元/克</div>
-          </div>
-          <div>
-              <span style="color:#49E820; font-size:16px; font-weight:600;">换购价</span>
-              <div style="color:#0C7B62; font-size:22px; font-weight:700;">-元/克</div>
-          </div>
-          <div>
-              <span style="color:#49E820; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:02:47</div>
-          </div>
-      </div>
-    </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
-      <div style="display:flex; align-items:center; margin-bottom:10px; border-bottom:1px solid #00f7ff33; padding-bottom:8px;">
-        <img src="https://cache.ip138.com/gold/image/public/company/tiny/laofengxiang.png" style="width:32px; height:32px; margin-right:12px;">
-        <span style="font-size:18px; font-weight:700;">老凤祥</span>
-      </div>
-      <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
-          <div>
-              <span style="color:#C6027C; font-size:16px; font-weight:600;">零售价</span>
-              <div style="color:#0E5416; font-size:22px; font-weight:700;">1095元/克</div>
-          </div>
-          <div>
-              <span style="color:#C6027C; font-size:16px; font-weight:600;">换购价</span>
-              <div style="color:#0E5416; font-size:22px; font-weight:700;">925元/克</div>
-          </div>
-          <div>
-              <span style="color:#C6027C; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:02:47</div>
+              <span style="color:#3B9443; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:22:45</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
@@ -90,16 +33,54 @@
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#B9D38C; font-size:16px; font-weight:600;">零售价</span>
-              <div style="color:#F105BF; font-size:22px; font-weight:700;">1093元/克</div>
+              <span style="color:#22AB75; font-size:16px; font-weight:600;">零售价</span>
+              <div style="color:#B7973F; font-size:22px; font-weight:700;">1068元/克</div>
           </div>
           <div>
-              <span style="color:#B9D38C; font-size:16px; font-weight:600;">换购价</span>
-              <div style="color:#F105BF; font-size:22px; font-weight:700;">919元/克</div>
+              <span style="color:#22AB75; font-size:16px; font-weight:600;">换购价</span>
+              <div style="color:#B7973F; font-size:22px; font-weight:700;">898元/克</div>
           </div>
           <div>
-              <span style="color:#B9D38C; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:02:47</div>
+              <span style="color:#22AB75; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:22:45</div>
+          </div>
+      </div>
+    </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
+      <div style="display:flex; align-items:center; margin-bottom:10px; border-bottom:1px solid #00f7ff33; padding-bottom:8px;">
+        <img src="https://cache.ip138.com/gold/image/public/company/tiny/lukfook.png" style="width:32px; height:32px; margin-right:12px;">
+        <span style="font-size:18px; font-weight:700;">六福珠宝</span>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
+          <div>
+              <span style="color:#6D6EA3; font-size:16px; font-weight:600;">零售价</span>
+              <div style="color:#E2E0FC; font-size:22px; font-weight:700;">1069元/克</div>
+          </div>
+          <div>
+              <span style="color:#6D6EA3; font-size:16px; font-weight:600;">换购价</span>
+              <div style="color:#E2E0FC; font-size:22px; font-weight:700;">901元/克</div>
+          </div>
+          <div>
+              <span style="color:#6D6EA3; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:22:45</div>
+          </div>
+      </div>
+    </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
+      <div style="display:flex; align-items:center; margin-bottom:10px; border-bottom:1px solid #00f7ff33; padding-bottom:8px;">
+        <img src="https://cache.ip138.com/gold/image/public/company/tiny/bjcaibai.png" style="width:32px; height:32px; margin-right:12px;">
+        <span style="font-size:18px; font-weight:700;">菜百首饰</span>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
+          <div>
+              <span style="color:#6D9E49; font-size:16px; font-weight:600;">零售价</span>
+              <div style="color:#62C50A; font-size:22px; font-weight:700;">1075元/克</div>
+          </div>
+          <div>
+              <span style="color:#6D9E49; font-size:16px; font-weight:600;">换购价</span>
+              <div style="color:#62C50A; font-size:22px; font-weight:700;">-元/克</div>
+          </div>
+          <div>
+              <span style="color:#6D9E49; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:22:45</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
@@ -109,35 +90,35 @@
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#FE1F09; font-size:16px; font-weight:600;">零售价</span>
-              <div style="color:#AA659A; font-size:22px; font-weight:700;">1093元/克</div>
+              <span style="color:#CCA6C7; font-size:16px; font-weight:600;">零售价</span>
+              <div style="color:#CB7E89; font-size:22px; font-weight:700;">1069元/克</div>
           </div>
           <div>
-              <span style="color:#FE1F09; font-size:16px; font-weight:600;">换购价</span>
-              <div style="color:#AA659A; font-size:22px; font-weight:700;">928元/克</div>
+              <span style="color:#CCA6C7; font-size:16px; font-weight:600;">换购价</span>
+              <div style="color:#CB7E89; font-size:22px; font-weight:700;">904元/克</div>
           </div>
           <div>
-              <span style="color:#FE1F09; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:00:02</div>
+              <span style="color:#CCA6C7; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:20:01</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
       <div style="display:flex; align-items:center; margin-bottom:10px; border-bottom:1px solid #00f7ff33; padding-bottom:8px;">
-        <img src="https://cache.ip138.com/gold/image/public/company/tiny/chowtaiseng.png" style="width:32px; height:32px; margin-right:12px;">
-        <span style="font-size:18px; font-weight:700;">周大生</span>
+        <img src="https://cache.ip138.com/gold/image/public/company/tiny/laofengxiang.png" style="width:32px; height:32px; margin-right:12px;">
+        <span style="font-size:18px; font-weight:700;">老凤祥</span>
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#231E53; font-size:16px; font-weight:600;">零售价</span>
-              <div style="color:#32898F; font-size:22px; font-weight:700;">-元/克</div>
+              <span style="color:#BE36AD; font-size:16px; font-weight:600;">零售价</span>
+              <div style="color:#777A4E; font-size:22px; font-weight:700;">1066元/克</div>
           </div>
           <div>
-              <span style="color:#231E53; font-size:16px; font-weight:600;">换购价</span>
-              <div style="color:#32898F; font-size:22px; font-weight:700;">-元/克</div>
+              <span style="color:#BE36AD; font-size:16px; font-weight:600;">换购价</span>
+              <div style="color:#777A4E; font-size:22px; font-weight:700;">901元/克</div>
           </div>
           <div>
-              <span style="color:#231E53; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">-</div>
+              <span style="color:#BE36AD; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:22:45</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
@@ -147,16 +128,16 @@
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#2690A0; font-size:16px; font-weight:600;">交易价格</span>
-              <div style="color:#39566B; font-size:22px; font-weight:700;">3615.81 <span style="color: #888888; font-size: 16px">美元/盎司</span></div>
+              <span style="color:#F995CB; font-size:16px; font-weight:600;">交易价格</span>
+              <div style="color:#B8AE73; font-size:22px; font-weight:700;">3563.29 <span style="color: #888888; font-size: 16px">美元/盎司</span></div>
           </div>
           <div>
-              <span style="color:#2690A0; font-size:16px; font-weight:600;">换算价格</span>
-              <div style="color:#39566B; font-size:22px; font-weight:700;">776.5915 <span style="color: #888888; font-size: 16px">元/克</span></div>
+              <span style="color:#F995CB; font-size:16px; font-weight:600;">换算价格</span>
+              <div style="color:#B8AE73; font-size:22px; font-weight:700;">763.3524 <span style="color: #888888; font-size: 16px">元/克</span></div>
           </div>
           <div>
-              <span style="color:#2690A0; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:02:46</div>
+              <span style="color:#F995CB; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:22:44</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
@@ -166,16 +147,16 @@
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#9E2F8A; font-size:16px; font-weight:600;">交易价格</span>
-              <div style="color:#A85D41; font-size:22px; font-weight:700;">777.01 <span style="color: #888888; font-size: 16px">人民币/克</span></div>
+              <span style="color:#2B72F4; font-size:16px; font-weight:600;">交易价格</span>
+              <div style="color:#FF714F; font-size:22px; font-weight:700;">762.74 <span style="color: #888888; font-size: 16px">人民币/克</span></div>
           </div>
           <div>
-              <span style="color:#9E2F8A; font-size:16px; font-weight:600;">换算价格</span>
-              <div style="color:#A85D41; font-size:22px; font-weight:700;">777.01 <span style="color: #888888; font-size: 16px">元/克</span></div>
+              <span style="color:#2B72F4; font-size:16px; font-weight:600;">换算价格</span>
+              <div style="color:#FF714F; font-size:22px; font-weight:700;">762.74 <span style="color: #888888; font-size: 16px">元/克</span></div>
           </div>
           <div>
-              <span style="color:#9E2F8A; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 10:23:50</div>
+              <span style="color:#2B72F4; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 10:17:10</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
@@ -185,16 +166,16 @@
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#0EE9E1; font-size:16px; font-weight:600;">交易价格</span>
-              <div style="color:#D56835; font-size:22px; font-weight:700;">42.18 <span style="color: #888888; font-size: 16px">美元/盎司</span></div>
+              <span style="color:#7273CC; font-size:16px; font-weight:600;">交易价格</span>
+              <div style="color:#E82649; font-size:22px; font-weight:700;">41.47 <span style="color: #888888; font-size: 16px">美元/盎司</span></div>
           </div>
           <div>
-              <span style="color:#0EE9E1; font-size:16px; font-weight:600;">换算价格</span>
-              <div style="color:#D56835; font-size:22px; font-weight:700;">9.0593 <span style="color: #888888; font-size: 16px">元/克</span></div>
+              <span style="color:#7273CC; font-size:16px; font-weight:600;">换算价格</span>
+              <div style="color:#E82649; font-size:22px; font-weight:700;">8.884 <span style="color: #888888; font-size: 16px">元/克</span></div>
           </div>
           <div>
-              <span style="color:#0EE9E1; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 13:02:46</div>
+              <span style="color:#7273CC; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 13:22:41</div>
           </div>
       </div>
     </div><div style="margin-bottom:15px; padding:15px; border:1px solid #00f7ff33; border-radius:8px;">
@@ -204,16 +185,16 @@
       </div>
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:10px;">
           <div>
-              <span style="color:#4CCDCE; font-size:16px; font-weight:600;">交易价格</span>
-              <div style="color:#AB258D; font-size:22px; font-weight:700;">10118 <span style="color: #888888; font-size: 16px">人民币/千克</span></div>
+              <span style="color:#FC944C; font-size:16px; font-weight:600;">交易价格</span>
+              <div style="color:#B99017; font-size:22px; font-weight:700;">9789 <span style="color: #888888; font-size: 16px">人民币/千克</span></div>
           </div>
           <div>
-              <span style="color:#4CCDCE; font-size:16px; font-weight:600;">换算价格</span>
-              <div style="color:#AB258D; font-size:22px; font-weight:700;">10.118 <span style="color: #888888; font-size: 16px">元/克</span></div>
+              <span style="color:#FC944C; font-size:16px; font-weight:600;">换算价格</span>
+              <div style="color:#B99017; font-size:22px; font-weight:700;">9.789 <span style="color: #888888; font-size: 16px">元/克</span></div>
           </div>
           <div>
-              <span style="color:#4CCDCE; font-size:12px;">更新时间</span>
-              <div style="font-size:22px; font-weight:700;">2026-12-28 09:46:20</div>
+              <span style="color:#FC944C; font-size:12px;">更新时间</span>
+              <div style="font-size:22px; font-weight:700;">2026-12-30 09:46:20</div>
           </div>
       </div>
     </div>        
@@ -221,7 +202,7 @@
   <!-- 页脚 -->
   <div style="padding:20px; border-top:2px solid #00f7ff33; text-align:center;">
       <p style="margin:0; color:#fffc00; font-size:14px; line-height:1.6;">
-          ⚡ 数据更新：2026-12-28 15:30:34<br>
+          ⚡ 数据更新：2026-12-30 15:24:08<br>
           © 2025 · 实时行情追踪
       </p>
   </div>
