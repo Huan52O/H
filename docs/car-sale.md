@@ -512,7 +512,7 @@
                     <div style="flex:1;">
                       <div style="font-weight:700; color:#2b2d42;">奥迪A4L</div>
                       <div style="display:flex; gap:15px; margin-top:5px; justify-content:space-between;">
-                        <span style="color:#8d99ae;">28.98-32.98万</span>
+                        <span style="color:#8d99ae;">28.98-30.98万</span>
                         <span style="color:#ef233c; font-weight:700;">1373</span>
                       </div>
                     </div>
@@ -647,7 +647,7 @@
                     <div style="flex:1;">
                       <div style="font-weight:700; color:#2b2d42;">沃尔沃S60</div>
                       <div style="display:flex; gap:15px; margin-top:5px; justify-content:space-between;">
-                        <span style="color:#8d99ae;">30.69-38.49万</span>
+                        <span style="color:#8d99ae;">22.99-38.49万</span>
                         <span style="color:#ef233c; font-weight:700;">699</span>
                       </div>
                     </div>
@@ -1010,7 +1010,7 @@
                     <div style="flex:1;">
                       <div style="font-weight:700; color:#2b2d42;">沃尔沃S90</div>
                       <div style="display:flex; gap:15px; margin-top:5px; justify-content:space-between;">
-                        <span style="color:#8d99ae;">40.69-50.59万</span>
+                        <span style="color:#8d99ae;">30.99-50.59万</span>
                         <span style="color:#ef233c; font-weight:700;">1395</span>
                       </div>
                     </div>
@@ -1613,7 +1613,7 @@
                     <div style="flex:1;">
                       <div style="font-weight:700; color:#2b2d42;">小米YU7</div>
                       <div style="display:flex; gap:15px; margin-top:5px; justify-content:space-between;">
-                        <span style="color:#8d99ae;">23.35-38.99万</span>
+                        <span style="color:#8d99ae;">23.35-40.99万</span>
                         <span style="color:#ef233c; font-weight:700;">9105</span>
                       </div>
                     </div>
@@ -2003,7 +2003,7 @@
                     <div style="flex:1;">
                       <div style="font-weight:700; color:#2b2d42;">沃尔沃XC70插电式混动</div>
                       <div style="display:flex; gap:15px; margin-top:5px; justify-content:space-between;">
-                        <span style="color:#8d99ae;">41.19-49.69万</span>
+                        <span style="color:#8d99ae;">28.69-39.69万</span>
                         <span style="color:#ef233c; font-weight:700;">1477</span>
                       </div>
                     </div>
@@ -2936,7 +2936,7 @@
                     <div style="flex:1;">
                       <div style="font-weight:700; color:#2b2d42;">小米YU7</div>
                       <div style="display:flex; gap:15px; margin-top:5px; justify-content:space-between;">
-                        <span style="color:#8d99ae;">23.35-38.99万</span>
+                        <span style="color:#8d99ae;">23.35-40.99万</span>
                         <span style="color:#ef233c; font-weight:700;">9105</span>
                       </div>
                     </div>
@@ -3022,7 +3022,7 @@
   <div style="padding:20px; background:#2b2d42; text-align:center;">
       <p style="margin:0; color:#edf2f4; font-size:12px; line-height:1.5;">
           🏁 数据来源：中国汽车工业协会<br>
-          © 2025 AutoTrack 更新于：2026-12-31 14:57:06
+          © 2025 AutoTrack 更新于：2027-01-01 15:20:50
       </p>
   </div>
 </div>
